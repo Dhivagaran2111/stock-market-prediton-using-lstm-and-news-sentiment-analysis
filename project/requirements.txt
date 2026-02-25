@@ -9,3 +9,4 @@ newsapi-python==0.2.7
 textblob==0.17.1
 vaderSentiment==3.3.2
 python-dotenv==1.0.0
+streamlit==1.38.0
