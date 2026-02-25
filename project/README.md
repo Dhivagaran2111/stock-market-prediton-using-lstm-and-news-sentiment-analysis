@@ -46,6 +46,20 @@ Example:
 python main.py --ticker TSLA --days 365 --lookback 60 --epochs 100
 ```
 
+
+
+## Frontend Dashboard (Streamlit)
+
+Run the interactive frontend with:
+```bash
+streamlit run frontend_app.py
+```
+
+Then open the local URL shown in terminal (usually `http://localhost:8501`) to:
+- Configure ticker, lookback, epochs, and sentiment weight
+- Train the model from the browser
+- See validation metrics and forecast charts
+
 ## How It Works
 
 1. **Data Collection**: Fetches historical stock prices and recent news articles
